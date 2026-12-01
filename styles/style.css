@@ -1,26 +1,38 @@
 #main-container {
-    justify-content: center;
-    align-items: center;
     margin: 0 auto;
     background-color: #F2ECF6;
 }
 
 #site-header {
-    display: flex;
-    flex-direction: row;
     background-color: #21265E;
-    padding: 10px 10%;
-    align-items: center;
-    justify-content: center;
-    margin: 0 0 20px;
+    margin: 0 0 40px;
 }
 
-#site-header img {
-    width: 25%;
+#site-header-content {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1;
+    width: 60%;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+}
+
+#site-header-content-logo {
+    grid-row: 1;
+    grid-column: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#site-header-content-logo img {
+    width: 100%;
 }
 
 #header-navbar {
-    width: 70%;
+    grid-row: 1;
+    grid-column: 2;
 }
 
 #header-navbar ul {
@@ -37,7 +49,7 @@
 
 #header-navbar ul li a {
     display: block;
-    font-size: 30px;
+    font-size: xx-large;
     text-decoration: none;
     padding: 15px;
     color: #F2ECF6;
@@ -56,7 +68,7 @@
     align-items: center;
     justify-content: center;
     gap: 30px;
-    margin: 20px 0 0;
+    margin: 40px 0 0;
     color: #F2ECF6;
 }
 
@@ -64,5 +76,59 @@
     color: inherit;
     text-decoration: none;
     padding: 10px;
-    font-size: 20px;
+    font-size: x-large;
+}
+
+/* CSS for Main Site Body */
+
+#main-body {
+    width: 50%;
+    display: grid;
+    grid-template-columns: 1fr 3fr 1fr;
+    grid-template-rows: 3;
+    margin: 0 auto;
+    gap: 5px;
+}
+
+#main-body img {
+    width: 90%;
+    justify-self: center;
+    align-self: center;
+}
+
+#main-body div {
+    border: 3px solid #8E7BCC;
+    padding: 5px;
+    font-size: x-large;
+}
+
+#main-body-welcome-banner {
+    grid-row: 1;
+    grid-column: 2/4;
+    text-align: center;
+}
+
+#main-body-text {
+    grid-row: 2/4;
+    grid-column: 2;
+}
+
+#main-body-text ul {
+    list-style-image: url('img/star_icon.png');
+    list-style-type: disc;
+}
+
+#main-body-img-tl {
+    grid-row: 1;
+    grid-column: 1;
+}
+
+#main-body-img-mr {
+    grid-row: 2/4;
+    grid-column: 3;
+}
+
+#main-body-img-bl {
+    grid-row: 3;
+    grid-column: 1;
 }
