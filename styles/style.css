@@ -171,3 +171,8 @@
     width: 100%;
     align-self: center;
 }
+
+#main-body-img-gf {
+    grid-column: 3/4;
+    grid-row: 2/3;
+}
