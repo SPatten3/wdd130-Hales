@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Star Life Cycle</title>
     <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/star-life-cycle.css">
 </head>
 
 <body id="main-container">
-
     <header id="site-header">
         <div id="site-header-content">
             <a href="index.html" id="site-header-content-logo">
@@ -19,62 +18,81 @@
             <nav id="header-navbar">
                 <ul>
                     <li><a href="index.html">Home</a></li>
-                    <li><a href="star-life-cycle.html">Star Lifecycle</a></li>
+                    <li><a href="star-life-cycle.html" aria-current="page">Star Lifecycle</a></li>
                     <li><a href="galaxy-facts.html">Galaxy Facts</a></li>
                 </ul>
             </nav>
         </div>
     </header>
 
-    <main id="main-body">
-
-        <div id="main-body-welcome-banner">
-            <h2>The Life Cycle of a Star</h2>
+    <main class="star-page">
+        <div class="star-intro">
+            <h1>The Life Cycle of a Star</h1>
             <p>
-                Like many things in the universe, stars have life cycles.
-                There is nothing permanent in this world. This includes stars.
-                Let's look at the different stages of a star's life!
+                Stars begin in clouds of gas and dust. What happens next
+                depends largely on how much mass a star has.
             </p>
         </div>
 
-        <div id="main-body-text">
-            <h3 style="text-align:center;">Star Life Cycle Stages</h3>
+        <section class="star-stages">
+            <h2>Star Life Cycle Stages</h2>
 
             <ol>
-                <li>Clumps of dust and gas collect in molecular clouds and eventually collapse under gravity.</li>
-                <li>A protostar forms. This is a young star that has not yet started nuclear fusion.</li>
-                <li>The protostar grows and becomes either a Sun-like star or a massive star.</li>
-                <li>Sun-like stars become Red Giants, while massive stars become Red Supergiants.</li>
-                <li>Red Giants form Planetary Nebulae. Red Supergiants explode as Supernovae.</li>
-                <li>Planetary Nebulae become White Dwarfs, while Supernovae become Neutron Stars or Black Holes.</li>
+                <li>
+                    A clump of gas and dust inside a molecular cloud
+                    begins to collapse under its own gravity.
+                </li>
+                <li>
+                    A protostar forms. Its core heats up as more
+                    material falls inward.
+                </li>
+                <li>
+                    When hydrogen fusion begins in the core, the star
+                    enters the main sequence. Both Sun-like stars and
+                    massive stars spend most of their lives in this stage.
+                </li>
+                <li>
+                    As their cores run low on hydrogen, Sun-like stars
+                    expand into red giants. Massive stars can grow
+                    into red supergiants.
+                </li>
+                <li>
+                    A Sun-like star sheds its outer layers, forming a
+                    planetary nebula. A massive star can end its life
+                    in a supernova explosion.
+                </li>
+                <li>
+                    A white dwarf remains at the center of the planetary
+                    nebula. The collapsed core of a massive star can
+                    become a neutron star or a black hole.
+                </li>
             </ol>
-        </div>
+        </section>
 
-        <img src="img/star-life-cycle.png"
-             alt="Diagram showing the life cycle of a star"
-             id="main-body-img-mr">
+        <img class="star-diagram"
+             src="img/star-life-cycle.png"
+             alt="Diagram showing the life cycles of Sun-like and massive stars">
 
+        <img class="star-photo"
+             src="img/stsci-01f3n9k6pr8b5y9cz2qd7asqpt-1.png"
+             alt="Luminous blue variable star">
     </main>
 
     <footer id="site-footer">
         <h2>Want more information?</h2>
 
-        <a href="https://www.nasa.gov" target="_blank">
-            <img src="img/nasa-logo.svg" alt="NASA Logo">
+        <a href="https://www.nasa.gov/" target="_blank" rel="noopener">
+            <img src="img/nasa-logo.svg" alt="NASA">
         </a>
 
-        <a href="https://www.nationalgeographic.com/" target="_blank"
-           style="background-color: #F2ECF6; border-radius: 5px;">
-            <img src="img/redesign-logo.svg" alt="National Geographic Logo">
+        <a class="natgeo-link" href="https://www.nationalgeographic.com/"
+           target="_blank" rel="noopener">
+            <img src="img/redesign-logo.svg" alt="National Geographic">
         </a>
 
-        <a href="https://www.britannica.com/" target="_blank">
-            <img src="img/MendelNewThistleLogo.webp"
-                 alt="Encyclopedia Britannica Logo"
-                 style="width: 80%;">
+        <a href="https://www.britannica.com/" target="_blank" rel="noopener">
+            <img src="img/MendelNewThistleLogo.webp" alt="Encyclopedia Britannica">
         </a>
     </footer>
-
 </body>
-
 </html>

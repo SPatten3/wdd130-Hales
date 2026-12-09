@@ -1,0 +1,143 @@
+
+.star-page {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    grid-template-areas:
+        "intro  diagram"
+        "stages diagram";
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    gap: 20px 32px;
+    font-family: "Times New Roman", Times, serif;
+}
+
+
+.star-page {
+    grid-template-areas:
+        "intro  diagram"
+        "stages diagram"
+        "stages photo";
+    grid-template-rows: auto 1fr auto;
+}
+
+.star-intro {
+    grid-area: intro;
+    text-align: center;
+}
+
+.star-intro h1 {
+    margin: 0 0 10px;
+}
+
+.star-intro p {
+    margin: 0;
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+.star-stages {
+    grid-area: stages;
+    border: 5px solid #8E7BCC;
+    border-radius: 6px;
+    padding: 20px;
+}
+
+.star-stages h2 {
+    margin: 0 0 20px;
+    text-align: center;
+}
+
+.star-stages ol {
+    display: grid;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.star-stages li {
+    padding-left: 36px;
+    background: url("../img/star_icon.png") no-repeat left 3px;
+    background-size: 24px 24px;
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+.star-diagram,
+.star-photo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.star-diagram {
+    grid-area: diagram;
+    align-self: start;
+}
+
+.star-photo {
+    grid-area: photo;
+    align-self: end;
+}
+
+#site-footer .natgeo-link {
+    background-color: #F2ECF6;
+    border-radius: 5px;
+}
+
+#site-footer img {
+    display: block;
+    width: auto;
+    max-width: 130px;
+    height: auto;
+    max-height: 55px;
+}
+
+
+@media (max-width: 700px) {
+    #site-header-content {
+        width: 95%;
+        grid-template-columns: 65px minmax(0, 1fr);
+    }
+
+    #header-navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    #header-navbar ul li a {
+        padding: 8px;
+        font-size: 1rem;
+    }
+
+    .star-page {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "intro"
+            "diagram"
+            "stages"
+            "photo";
+    }
+
+    .star-diagram,
+    .star-photo {
+        max-width: 360px;
+        justify-self: center;
+    }
+
+    #site-footer {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    #site-footer h2 {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+}

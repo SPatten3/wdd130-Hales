@@ -171,15 +171,3 @@
     width: 100%;
     align-self: center;
 }
-
-#main-body-img-gf {
-    grid-column: 3/4;
-    grid-row: 2/4;
-    transform: rotate(90deg) scale(2.5);
-}
-
-#main-body-welcome-banner-gf {
-    grid-row: 1;
-    grid-column: 2/3;
-    text-align: center;
-}
