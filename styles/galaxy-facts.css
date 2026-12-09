@@ -1,0 +1,234 @@
+#main-container {
+    margin: 0 auto;
+    background-color: #F2ECF6;
+}
+
+/* Header */
+
+#site-header {
+    background-color: #21265E;
+    margin: 0 0 40px;
+}
+
+#site-header-content {
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr;
+    width: 60%;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: center;
+    font-family: "Times New Roman";
+}
+
+#site-header-content-logo {
+    grid-row: 1;
+    grid-column: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#site-header-content-logo img {
+    width: 100%;
+}
+
+#header-navbar {
+    grid-row: 1;
+    grid-column: 2;
+}
+
+#header-navbar ul {
+    list-style-type: none;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+
+#header-navbar ul li a {
+    display: block;
+    font-size: xx-large;
+    text-decoration: none;
+    padding: 15px;
+    color: #F2ECF6;
+    border-radius: 10px;
+}
+
+#header-navbar ul li a:hover,
+#header-navbar ul li a:active {
+    background-color: #8E7BCC;
+}
+
+/* Footer */
+
+#site-footer {
+    display: flex;
+    flex-direction: row;
+    background-color: #21265E;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 40px 0 0;
+    color: #F2ECF6;
+}
+
+#site-footer a {
+    color: inherit;
+    text-decoration: none;
+    padding: 10px;
+    font-size: x-large;
+}
+
+/* Main Site Body */
+
+#main-body {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 1fr);
+    grid-template-areas:
+        "intro diagram"
+        "stages diagram"
+        "stages photo";
+    grid-template-rows: auto 1fr auto;
+    width: 90%;
+    max-width: 960px;
+    margin: 0 auto;
+    gap: 20px 32px;
+    font-family: "Times New Roman", Times, serif;
+}
+
+/* Welcome Banner */
+
+#main-body-welcome-banner {
+    grid-area: intro;
+    text-align: center;
+    border: none;
+    padding: 0;
+}
+
+#main-body-welcome-banner h2 {
+    margin: 0 0 10px;
+}
+
+#main-body-welcome-banner p {
+    margin: 0;
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+/* Main Text Section */
+
+#main-body-text {
+    grid-area: stages;
+    border: 5px solid #8E7BCC;
+    border-radius: 6px;
+    padding: 20px;
+    font-size: 1.125rem;
+}
+
+#main-body-text h3 {
+    margin: 0 0 20px;
+    text-align: center;
+    font-family: "Times New Roman", Times, serif;
+}
+
+#main-body-text ol {
+    display: grid;
+    gap: 18px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#main-body-text ol li {
+    padding-left: 36px;
+    background: url("../img/star_icon.png") no-repeat left 3px;
+    background-size: 24px 24px;
+    font-size: 1.125rem;
+    line-height: 1.5;
+}
+
+/* Images */
+
+#main-body-img-mr,
+#main-body-img-bl {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: none;
+    padding: 0;
+}
+
+#main-body-img-mr {
+    grid-area: diagram;
+    align-self: start;
+}
+
+#main-body-img-bl {
+    grid-area: photo;
+    align-self: end;
+}
+
+/* Footer Styling */
+
+#site-footer .natgeo-link {
+    background-color: #F2ECF6;
+    border-radius: 5px;
+}
+
+#site-footer img {
+    display: block;
+    width: auto;
+    max-width: 130px;
+    height: auto;
+    max-height: 55px;
+}
+
+/* Mobile Layout */
+
+@media (max-width: 700px) {
+
+    #site-header-content {
+        width: 95%;
+        grid-template-columns: 65px minmax(0, 1fr);
+    }
+
+    #header-navbar ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        margin: 0;
+        padding: 0;
+    }
+
+    #header-navbar ul li a {
+        padding: 8px;
+        font-size: 1rem;
+    }
+
+    #main-body {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "intro"
+            "diagram"
+            "stages"
+            "photo";
+    }
+
+    #main-body-img-mr,
+    #main-body-img-bl {
+        max-width: 360px;
+        justify-self: center;
+    }
+
+    #site-footer {
+        flex-wrap: wrap;
+        gap: 12px;
+        padding: 16px;
+    }
+
+    #site-footer h2 {
+        width: 100%;
+        margin: 0;
+        text-align: center;
+    }
+}
